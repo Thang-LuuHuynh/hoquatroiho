@@ -17,4 +17,54 @@ Video 6.1: Nguồn nguyên liệu
 •	Sinh khối (biomass): có nhắc đến rác thải nông nghiệp.
 •	Ba nguồn năng lượng không tái tạo: than đá, dầu mỏ và khí thiên nhiên.
 •	Khái niệm “tái tạo” mang tính tương đối, tùy theo thang thời gian xét đến.
-Chuyển hóa CO2 thành cái có ích, H2 xanh, chuyển hóa cái gì tới gì, kết quả là gì 
+Chuyển hóa CO2 thành cái có ích, H2 xanh, chuyển hóa cái gì tới gì, kết quả là gì , ,phải nắm được điểm nghẽn, giá thành H2 xanh, giảm giá thành, nguồn gốc biomass, phân loại nguyên liệu có nguồn gốc sinh khối, thế hệ 2 ko cạnh tranh lương thực, nhưng chiếm quỹ đất, thế hệ  3 tròng dưới nước, câu hỏi vd cho cây thuộc thế hệ mấy có tiêu chí và đặc điểm , nhựa PE xanh từ cây mía, hóa học của hợp chất lignin, là phân tử thay thế tìm năng dầu mỏ, có nhiều benzen , tại sao cần, do cạn kiệt ô nhiễm môi trường, tái tạo co2, biomass, mỗi ví dụ là gì, co2 nuôi tảo, chuyển hóa thành cái khác?? 
+Chương 7 xúc tác sắt, trong cái quy trình xài rất nhiều điện haber bosch process sx liên tục , diesel với biodiesel khác nhua công thức hóa học, còn entanol và bioentanol giống, hỗ hợp este, glycerrol giữ ẩm, ko phát thải lưu huỳnh nhưng còn CO2 và NOX, phân loại quy trình nào dùng thiết bị sản xuất mẻ hay liên tục , khái niệm chất tinh khiết có thi, video 7.1 thời gian rút ngắn, mở rộng quy mô, tiết kiệm diện tích, giảm lượng tác chất đi, ít chất thải, năng lượng, mất thời gian truyền nhiệt, tỉ lệ diện tích / thể tích, không gian nhỏ tạo nhiều diện tích, slide video 7.2 tốn nhiều tác chất, quản lý nhiệt độ tốt, khó tản nhiệt, ưu điểm thiết bị phản ứng vi mao quản, ứng dụng nhiều dược phẩm, bước sóng, dung môi phân cực thì tác dụng với vi sóng sốt, tác dụng như nào với dung môi, 
+TÓM LẠI : 
+1, 2. Tác động của công nghiệp hóa chất, hóa chất cơ bản, tinh khiết
+•	Hợp chất cơ khí [?], sinh khối, NOx, CO₂.
+•	Sinh ra gì?
+•	Ô nhiễm nước
+•	Ngành công nghiệp dệt nhuộm:
+o	Màu.
+o	Tảo hoa nở, xi mạ 
+o	Xử lí kim loại nặng.
+•	Sản xuất quặng boxit → Chất thải gì?
+•	Bùn đỏ.
+•	Tai nạn: trong slide, do gì gây ra
+3. Định nghĩa hóa học xanh
+•	Bao nhiêu nghĩa?
+•	Ví dụ từng nguyên tắc (1 và 2 quan trọng).
+•	E-factor và chỉ số hữu hiệu nguyên tử (cái nào sản phẩm chính).
+•	Chất thải?
+•	Tổng sản phẩm?
+•	Trừ hồi lưu. 
+•	Đốt cháy S, CO₂.
+4. Xúc tác
+•	Định nghĩa?
+•	Phân loại?
+•	Đặc điểm quan trọng.
+•	Ví dụ: Tổng hợp NH₃? Lọc dầu? Xử lý khí thải?
+•	Xúc tác là gì? Output?
+5. Dung môi
+•	Vai trò.
+•	Hữu cơ (dễ… [?]).
+•	Giải pháp…
+•	Dung môi thay thế [?]. siêu tới hạn, chất lỏng ION, 
+•	Phân loại dung môi?
+•	Liên hệ C7 vi sóng,
+•	Giặt khô?
+6. Nguyên liệu tái tạo
+•	Cái gì không tái tạo (3 cái).
+•	CO₂, biomass.
+•	CO₂: (… là gì?; … thành phần; output). Power to x là gì, điểm yếu, output, 
+•	Biomass:
+o	Là gì?
+o	Ví dụ.
+o	Lignin → Ứng dụng quan trọng.
+o	Benzen?
+•	Thức ăn dư thừa, thải [?].
+•	Nguồn phát thải CO₂.
+•	Từ biomass sản xuất được gì?
+7. 
+•	Dùng mẻ
+•	Dòng? Cung cấp năng lượng hiệu quả, cách hoạt động, tác động dung môi
